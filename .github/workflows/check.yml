@@ -7,7 +7,6 @@ name: VPN Gate Node Check
 on:
   schedule:
     - cron: '0 */4 * * *'
-
   workflow_dispatch:
     inputs:
       max_nodes:
@@ -137,3 +136,4 @@ jobs:
         run: |
           echo "订阅地址：https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/nodes.txt"
           echo "仪表盘：  https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/"
+
